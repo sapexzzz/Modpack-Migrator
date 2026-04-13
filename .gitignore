@@ -1,0 +1,5 @@
+.env
+utils/__pycache__/
+__pycache__/
+core/__pycache__/
+api/__pycache__/
